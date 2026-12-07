@@ -7,27 +7,22 @@
 
 ```
 Skill-Library/
-├── .agents/plugins/marketplace.json   # 市场清单（41 个插件）
+├── .agents/plugins/marketplace.json   # 市场清单（34 个插件，权威来源）
 ├── agents/plugins/marketplace.json    # 同内容副本（双保险）
-├── plugins/                           # 41 个 Codex 插件（.codex-plugin + skills + LICENSE）
-│   ├── anti-defensive-writing/
-│   ├── paper-skill/
-│   ├── paperspine5/
-│   ├── agent-skills/
-│   ├── modern-web-guidance/
-│   ├── egm/
-│   ├── open-code-review/
-│   ├── skillspector/
-│   ├── ...（共 41 个）
+├── plugins/                           # 34 个 Codex 插件（.codex-plugin + skills + LICENSE）
 └── openwebui-export/                  # Open WebUI 导入包（6 个分类 zip + 说明）
-    ├── A-学术写作.zip  (9 技能)
-    ├── B-论文阅读.zip  (6 技能)
-    ├── C-工程开发.zip  (43 技能)
-    ├── D-文档办公.zip  (3 技能)
-    ├── E-Prompt工程.zip (2 技能)
-    ├── F-元工具.zip    (71 技能)
+    ├── A-学术写作.zip
+    ├── B-论文阅读.zip
+    ├── C-工程开发.zip
+    ├── D-文档办公.zip
+    ├── E-Prompt工程.zip
+    ├── F-元工具.zip
     └── README.md
 ```
+
+插件以 `marketplace.json` 为准，本文不再重复列清单，避免与仓库实际内容不同步。
+
+撤下的插件不会留在这个仓库；原件存放在本地 `03-Archive`，需要回归时移回 `plugins/` 并在 `marketplace.json` 登记即可。
 
 ## 接入方法
 
@@ -47,8 +42,10 @@ Skill-Library/
 
 > 或直接在仓库页面下载 `openwebui-export/*.zip` 再「导入」上传。
 
+> 注意：这些 zip 是静态快照（最近重建 2026-11-15），插件增删后需重新打包才会反映。
+
 ## 更新流程
-1. 在本地 `D:\Reborn\skill\Skill-Library\GPT-Export` 整理好市场与技能
+1. 在本地 `D:\Reborn\skill\Skill-Library` 整理好市场与技能，同步到 `GitHub-Sync\plugins` 与 `marketplace.json`
 2. `git add . && git commit -m "..." && git push`
 3. 各端按上述方式刷新
 

@@ -6,14 +6,14 @@
 
 ### 1.1 `fyp-writing-guide\`（FYP 专属，优先级最高）
 
-位置：`D:\Reborn\01-study\fyp1\fyp-writing-guide`（2026-11-13 从 `02-FYP` 迁到 03-knowledge，2026-11-15 迁入 `fyp1`；2026-11-16 与 `Administration` 重复的三份只保留后者，所以 handbook、briefing、Ch2 讲义按上表指到 `Administration`）。
+位置：`D:\Reborn\01-study\fyp1\fyp-writing-guide`（2026-11-13 从 `02-FYP` 迁到 03-knowledge，2026-11-15 迁入 `fyp1`；2026-11-16 与 `Administration` 重复的 handbook、briefing 只保留后者；Ch2 deck 只在本目录，按上表读取）。
 
 | 文件 | 回答什么问题 |
 |---|---|
 | `Administration\Handbook_Template_Forms\HANDBOOK OF BCS FYP Sem Sept 26_27_v11.docx (1).pdf` | 报告结构、章节职责、格式规范、评分与流程。第 8 章讲报告组织，8.3.2 为 FYP1 结构，8.4.12 为 FYP2 结构，第 9 章讲正文内容与标准规则 |
 | `Administration\Handbook_Template_Forms\FYP Briefing SE2627 (2).pdf` | 项目定位、里程碑、交付节奏 |
 | `Chapter 1_introduction (1).pdf` | 第一章的教学期望与写法 |
-| `Administration\Handbook_Template_Forms\Chapter 2_Literature Review_MrDanielTan.pptx` | 第二章的教学期望：技术背景，到相关系统对比，到方法论框架 |
+| `fyp-writing-guide\Chapter 2_Literature Review_MrDanielTan.pptx` | 第二章的教学期望：技术背景，到相关系统对比，到方法论框架 |
 | `Chapter 3_Research Methodology_DrTanalachimi.pdf` | 第三章的教学期望：研究哲学（positivism、pragmatism）、演绎与归纳、定量与定性与混合方法、抽样、数据收集、描述统计、效度与信度、伦理、章节结构 |
 | `Getting & Writing Preliminary Results for FYP1 (Marcella).pdf` | 第四章「初步结果」写什么、怎么组织：结果先行、图表呈现、过程与结果分开 |
 | `How to Write a Research Methodology.pdf` | 方法论章节的通用写法，与 Ch3 讲义互补 |
@@ -40,7 +40,7 @@
 | `Milestones Verification Form (FYP I)_SEPT2627.docx` | 里程碑定义，M8 初步实现、M9 初步结果、M10 文档提交。决定原型与测试属于 FYP1 |
 | `THESIS TECHNICAL SPECIFICATIONS (UNDERGRADUATE) Sem Sept 25_26.pdf` | 页数、字号、行距、装订等技术规范 |
 | `FYP ORIGINALITY REPORT (UTS-QA-FYP-ORIGINALITY)_v2.docx` | 原创性声明格式 |
-| `Chapter 2_Literature Review_MrDanielTan.pptx`、`FYP Briefing SE2627 (2).pdf` | 与知识库中同名文件重复，读一处即可 |
+| `FYP Briefing SE2627 (2).pdf` | 与 Administration 同名文件重复，读一处即可；Ch2 deck 只在 `fyp-writing-guide` |
 
 ## 3. 项目内文件：`D:\Reborn\01-study\fyp1`
 
@@ -54,8 +54,10 @@
 | `Chapter_3_Methodology\Chapter_3_Methodology.md` 第 3.5 节 | 三卷题量与时长、四维 rubric、评分分工的权威口径 |
 | `Chapter_3_Methodology\Chapter_3_引文核验与逐文分析.md` | 本章引用与逐文核验记录 |
 | `_Archive\Superseded_Chapter3_Planning_2026-11-08\` | 旧规划文件（`Evaluation_Scoring_Procedure`、`Integrated_Evaluation_Plan`），只作历史证据，不当口径 |
-| `Overview\Chapters1_2_Rationale_and_Top10_References.docx` | 第一二章的写作理由与十篇主文献分析 |
-| `Review_Comments\_Merged_Master_Review_Comments.docx` | 导师审阅意见合集，改稿前必读 |
+| `Overview\Chapters_1_3_Review_Notes_中文说明.md` 与 `.docx` | 第一二章逐段写作理由与主文献分析；旧件 `Chapters1_2_Rationale_and_Top10_References.docx` 已归档 `_Archive\Superseded_Comm_2026-11-08` |
+| `Review_Comments\FYP_Version_D_SV_Comments_Reviews_and_Responses_Master_Record.docx` | 导师审阅意见合集，改稿前必读；旧合并件 `_Merged_Master_Review_Comments.docx` 已归档 `_Archive\Superseded_Comm_2026-11-08` |
+| `Reference\Reader\PyTutor_Reader.html`、`SLR_Debugging_Reader.html` | 两篇待发 SV 论文的双语批注阅读页 |
+| `Record\` | 访谈与会议录音（m4a）、问答 PDF 与 `transcripts\` 转写；章节中文说明引用的访谈记录在这 |
 | `_Archive\Old_Chapter_Versions\Plain_Draft_before_Tang_Interview_2026-11-23\` | 2026-11-13 那一轮 plain 旧稿；2026-11-23 三章原 revised 稿已提升为同名现行 `.md`，工作目录不再保留 `_revised` 后缀文件 |
 
 ## 4. 章节与资料的对应

@@ -1,0 +1,16 @@
+{
+  "description": "Obsidian 笔记体系七件套（官方）：Markdown/Bases/Canvas/剪藏/CLI/Headless，手机只读、电脑改",
+  "license": "MIT",
+  "name": "obsidian-skills",
+  "version": "1.0.0",
+  "interface": {
+    "displayName": "obsidian-skills",
+    "shortDescription": "Obsidian 笔记体系七件套（官方）",
+    "developerName": "obsidianmd",
+    "category": "Productivity"
+  },
+  "skills": "./skills/",
+  "author": {
+    "name": "obsidianmd"
+  }
+}

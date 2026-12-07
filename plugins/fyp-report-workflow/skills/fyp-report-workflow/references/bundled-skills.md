@@ -4,13 +4,13 @@
 
 优先规则：当前环境已装同名 skill 时用已装版本；路径失效、或换了机器读不到时，改用 `_Skills` 内的副本。行为一致，副本只是快照。
 
-规模：12 个目录 / 9.25 MB。2026-11-15 核对：8 份 `SKILL.md` 与运行时逐字节相同（doubao-academic-polish、doubao-academic-researcher、doubao-journal-format、doubao-reference-audit、fyp-report-workflow、pdf、sheet、word）；另外 4 份在运行时未安装（academic-humanizer、anti-defensive-writing、anti-defensive-writing-en、pptx），只能读 `_Skills` 里的快照。
+规模：12 个目录 / 9.58 MB（2026-11-24 复核）。2026-11-15 核对：8 份 `SKILL.md` 与运行时逐字节相同（doubao-academic-polish、doubao-academic-researcher、doubao-journal-format、doubao-reference-audit、fyp-report-workflow、pdf、sheet、word）；另外 4 份在运行时未安装（academic-humanizer、anti-defensive-writing、anti-defensive-writing-en、pptx），只能读 `_Skills` 里的快照。
 
 ## 清单
 
 | 目录 | 用途 | 什么时候读 |
 |---|---|---|
-| `fyp-report-workflow` | 本工作流自身。含 SKILL.md、五份 reference、`scripts/md2docx.py`（md 转 docx）与 `scripts/check_report.py`（结构与文风核查） | 任何 FYP 任务开始前。本文件的上一级目录就是它 |
+| `fyp-report-workflow` | 本工作流自身。含 SKILL.md、六份 reference、`scripts/md2docx.py`（md 转 docx）与 `scripts/check_report.py`（结构与文风核查） | 任何 FYP 任务开始前。本文件的上一级目录就是它 |
 | `doubao-academic-polish` | 论文正文写作总入口：整章起草、续写、扩写、补写、结构性修订，以及忠实润色与中译英（内部走 paper-write-zh / paper-write-en / paper-shape） | 要动正文内容——起草整章、改小节顺序、成段重写时 |
 | `anti-defensive-writing` | 中文学术写作的反防御性原则与自查清单 | 写中文学术段落前 |
 | `anti-defensive-writing-en` | 上者的英文版 | 报告正文为英文，起草时以这份为准更贴合语感 |

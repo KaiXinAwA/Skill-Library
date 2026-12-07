@@ -1,0 +1,10 @@
+{
+  "name": "scipilot-figure-skill",
+  "version": "1.0.0",
+  "description": "Create publication-quality scientific figures: chart selection, data profiling, journal specs, plot recipes, layout and visual QA preflight.",
+  "author": {
+    "name": "vendor import"
+  },
+  "license": "MIT",
+  "skills": "`./skills/"
+}

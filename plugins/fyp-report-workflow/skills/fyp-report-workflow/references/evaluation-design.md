@@ -33,7 +33,7 @@
 
 - **Code Correction：** 全自动。提交的代码在隔离沙箱中跑隐藏测试用例，与 Online Python Tutor 类判题系统和 Bassner 的自动评分实践一致。
 - **Error Identification：** 规则匹配加研究者复核。
-- **Cause Explanation：** 两名专家按 0 至 2 rubric 独立评分，用 Cohen's kappa 衡量一致性，目标不低于 0.7，对应 HypoCompass 的双人评分做法。分歧时对rubric讨论后取共识分。
+- **Cause Explanation：** 主管导师 Ms. Aderline Song Ke Xin 与联合导师 Dr. Michael Tang 两名评分者按 0 至 2 rubric 独立评分，用 Cohen's kappa 衡量一致性，目标不低于 0.7，对应 HypoCompass 的双人评分做法。分歧时对照 rubric 讨论后取共识分。
 - **Verification：** 自动覆盖检查加研究者复核。
 - **AI 绝不当最终评分者。** 用 LLM 去批改不给 AI 的测试，会污染正在测量的条件。
 
@@ -48,7 +48,7 @@
 2026-11-23 Tang 访谈后状态：
 
 - **课堂发布许可（已闭环）：** Dr. Michael Tang 同意把 Google Form 链接发到课程 Google Classroom。剩余为 lab 或 tutorial 场次安排；这是发布渠道许可，不是签字或 consent form 流程，不要自行添加签字流程。
-- **共同指导（已闭环）：** Dr. Michael Tang 同意担任 co-supervisor；独立专家人选尚未任命。
+- **共同指导（已闭环）：** Dr. Michael Tang 同意担任 co-supervisor；成因解释双评分者定为主管导师与联合导师，不再另设独立专家。
 - **目标人群适配（待确认）：** CSS3563 学生与所选 Python 概念、bug 类型是否合适，留待三份测试卷定稿时核对。
 - 可行性的口头表态不等于招募、伦理、数据收集或排课的正式批准。写作时必须区分"计划"与"已确认"。
 

@@ -14,8 +14,9 @@ import re
 import sys
 
 from docx import Document
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_COLOR_INDEX
 from docx.oxml.ns import qn
+from lxml import etree
 from docx.shared import Cm, Pt, RGBColor
 
 BLACK = RGBColor(0x00, 0x00, 0x00)
@@ -38,7 +39,34 @@ def _set_run_font(run, cjk, size, bold=False):
         rfonts.set(qn("w:hAnsi"), "Times New Roman")
 
 
-def _emit_runs(p, text, cjk, size, bold):
+def _pin_heading_colour(doc):
+    """Hard-code heading colours to black.
+
+    The bundled template defines Heading 1-6 (and their linked char styles) with
+    w:themeColor="accent1" instead of a fixed value. Some previewers (in-app
+    docx panels, mobile/web viewers, WPS) read that style colour rather than the
+    run-level colour and render the headings almost white. Pinning 000000 keeps
+    headings readable in every renderer.
+    """
+    styles_el = doc.styles.element
+    for style in styles_el.findall(qn("w:style")):
+        style_id = style.get(qn("w:styleId")) or ""
+        if not re.match(r"^Heading[1-6](Char)?$", style_id):
+            continue
+        rpr = style.find(qn("w:rPr"))
+        if rpr is None:
+            rpr = etree.SubElement(style, qn("w:rPr"))
+        colour = rpr.find(qn("w:color"))
+        if colour is None:
+            colour = etree.SubElement(rpr, qn("w:color"))
+        for attr in ("w:themeColor", "w:themeShade", "w:themeTint"):
+            key = qn(attr)
+            if colour.get(key) is not None:
+                del colour.attrib[key]
+        colour.set(qn("w:val"), "000000")
+
+
+def _emit_runs(p, text, cjk, size, bold, highlight=False):
     """Inner pass: split `code` spans; inherit the outer bold state."""
     for part in re.split(r"(`.+?`)", text):
         if part.startswith("`") and part.endswith("`"):
@@ -53,15 +81,25 @@ def _emit_runs(p, text, cjk, size, bold):
         else:
             run = p.add_run(part)
             _set_run_font(run, cjk, size, bold=bold)
+        if highlight:
+            run.font.highlight_color = WD_COLOR_INDEX.YELLOW
+
+
+def _add_bold(p, text, cjk, size, bold, highlight):
+    for part in re.split(r"(\*\*.+?\*\*)", text):
+        if part.startswith("**") and part.endswith("**"):
+            _emit_runs(p, part[2:-2], cjk, size, True, highlight)
+        else:
+            _emit_runs(p, part, cjk, size, bold, highlight)
 
 
 def _add_inline(p, text, cjk, size, bold=False):
-    """Split **bold** markup first, then `code` inside each segment."""
-    for part in re.split(r"(\*\*.+?\*\*)", text):
-        if part.startswith("**") and part.endswith("**"):
-            _emit_runs(p, part[2:-2], cjk, size, True)
-        else:
-            _emit_runs(p, part, cjk, size, bold)
+    """Split ==highlight== first, then **bold**, then `code`."""
+    for part in re.split(r"(==.+?==)", text):
+        if len(part) > 4 and part.startswith("==") and part.endswith("=="):
+            _add_bold(p, part[2:-2], cjk, size, bold, True)
+        elif part:
+            _add_bold(p, part, cjk, size, bold, False)
 
 
 def md_to_docx(md_path, docx_path, cjk=False):
@@ -90,11 +128,23 @@ def md_to_docx(md_path, docx_path, cjk=False):
         rfonts.set(qn("w:hAnsi"), "Times New Roman")
 
     i = 0
+    skip_refs = False
     while i < len(lines):
         line = lines[i].rstrip()
         if not line.strip():
             i += 1
             continue
+        # Reference list stays in the md source only; the reader docx skips it.
+        if re.match(r"^#{1,3}\s+(Reference list|References|参考文献)\s*$", line.strip()):
+            skip_refs = True
+            i += 1
+            continue
+        if skip_refs:
+            if re.match(r"^#{1,6}\s+", line.strip()):
+                skip_refs = False
+            else:
+                i += 1
+                continue
         # horizontal rule
         if re.match(r"^-{3,}$", line.strip()):
             i += 1
@@ -171,6 +221,32 @@ def md_to_docx(md_path, docx_path, cjk=False):
                                     cjk, 10, bold=(ri == 0))
                 doc.add_paragraph().paragraph_format.space_after = Pt(2)
             continue
+        # image: ![alt](relative-or-absolute path)
+        m_img = re.match(r"^!\[([^\]]*)\]\(([^)]+)\)\s*$", line.strip())
+        if m_img:
+            rel = m_img.group(2).strip()
+            img_path = rel if os.path.isabs(rel) else os.path.join(
+                os.path.dirname(md_path), rel)
+            p = doc.add_paragraph()
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            if os.path.isfile(img_path):
+                p.add_run().add_picture(img_path, width=Cm(15))
+            else:
+                _add_inline(p, "[image not found: %s]" % rel, cjk, 11)
+            p.paragraph_format.space_before = Pt(6)
+            p.paragraph_format.space_after = Pt(2)
+            i += 1
+            continue
+        # figure caption line: Figure 3.1. ...
+        if re.match(r"^(Figure|图)\s+\d+\.\d+\.\s", line.strip()):
+            p = doc.add_paragraph()
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            _add_inline(p, line.strip(), cjk, 11)
+            for r in p.runs:
+                r.italic = True
+            p.paragraph_format.space_after = Pt(8)
+            i += 1
+            continue
         # bullet
         m = re.match(r"^\s*[-*]\s+(.*)$", line)
         if m:
@@ -199,6 +275,7 @@ def md_to_docx(md_path, docx_path, cjk=False):
         p.paragraph_format.space_after = Pt(6)
         i += 1
 
+    _pin_heading_colour(doc)
     doc.save(docx_path)
     print("Saved:", docx_path, os.path.getsize(docx_path))
 

@@ -1,0 +1,16 @@
+{
+  "name": "code-acceptance",
+  "version": "1.0.0",
+  "description": "AI 写完代码后必走的八步验收：需求核对、边界、安全、性能、可维护性、测试、回滚、责任。任何 AI 生成或改动的代码在宣布完成前先过这八步。",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "code-acceptance",
+    "shortDescription": "AI 写完代码后必走的八步验收：需求核对、边界、安全、性能、可维护性、测试、回滚、责任。任何 AI 生成或改动的代码在宣布完成前先过这八步。",
+    "developerName": "KaiXin",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "gsap-skills",
+  "version": "1.0.0",
+  "interface": {
+    "category": "Developer Tools",
+    "shortDescription": "GSAP 官方 8 份：core/timeline/ScrollTrigger/React/plugins/performance/frameworks/utils",
+    "displayName": "gsap-skills",
+    "developerName": "greensock"
+  },
+  "license": "MIT",
+  "description": "GSAP 官方 8 份：core/timeline/ScrollTrigger/React/plugins/performance/frameworks/utils",
+  "skills": "./skills/",
+  "author": {
+    "name": "greensock"
+  }
+}

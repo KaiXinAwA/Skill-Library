@@ -1,0 +1,8 @@
+{
+  "name": "skill-router",
+  "version": "1.0.0",
+  "description": "任务开始前先查映射表：该调哪个 skill、什么时候不该调。只做分派，不写内容。",
+  "author": { "name": "KaiXin" },
+  "license": "MIT",
+  "skills": "./skills/"
+}

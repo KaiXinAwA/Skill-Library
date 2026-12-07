@@ -1,0 +1,10 @@
+{
+  "name": "paper-reading-zh",
+  "version": "1.0.0",
+  "description": "中文论文精读：分体裁读法、数字逐项标出处、查不到的证据标"未核验"，产出可核对的阅读笔记。",
+  "author": {
+    "name": "vendor import"
+  },
+  "license": "MIT",
+  "skills": "`./skills/"
+}

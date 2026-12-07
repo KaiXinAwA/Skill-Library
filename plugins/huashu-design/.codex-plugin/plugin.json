@@ -1,0 +1,16 @@
+{
+  "name": "huashu-design",
+  "version": "1.0.0",
+  "interface": {
+    "category": "Developer Tools",
+    "shortDescription": "花叔Design：HTML 高保真原型、幻灯片、动画、可视化与专家评审，先出三个方向再执行",
+    "displayName": "huashu-design",
+    "developerName": "花叔 alchaincyf"
+  },
+  "license": "MIT",
+  "description": "花叔Design：HTML 高保真原型、幻灯片、动画、可视化与专家评审，先出三个方向再执行",
+  "skills": "./skills/",
+  "author": {
+    "name": "花叔 alchaincyf"
+  }
+}

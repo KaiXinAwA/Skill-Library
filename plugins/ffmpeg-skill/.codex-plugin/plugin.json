@@ -1,0 +1,16 @@
+{
+  "name": "ffmpeg-skill",
+  "version": "1.0.0",
+  "interface": {
+    "category": "Developer Tools",
+    "shortDescription": "本地 FFmpeg 音视频处理：剪切/拼接/改比例/字幕/响度/HDR，42 个工具，无需云端",
+    "displayName": "ffmpeg-skill",
+    "developerName": "kajisho5"
+  },
+  "license": "MIT",
+  "description": "本地 FFmpeg 音视频处理：剪切/拼接/改比例/字幕/响度/HDR，42 个工具，无需云端",
+  "skills": "./skills/",
+  "author": {
+    "name": "kajisho5"
+  }
+}

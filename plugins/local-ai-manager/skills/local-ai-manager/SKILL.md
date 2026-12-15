@@ -8,6 +8,18 @@ description: Manage this machine's local LLM stack (Ollama, Open WebUI, Docker, 
 > 本 Skill 把这台机器上已经核实过的本地 AI 部署知识固化下来，让任何 AI 工具（豆包、Codex、Claude Code、Cursor 等）一上来就懂环境，不用用户每次从头解释。
 > 所有事实来自 `D:\Reborn\03-knowledge\tech-notes\ai-system\` 下两份部署文档，未核实的推断不要写进来。
 
+## 0. 状态（2026-12-12 核对，先看这里）
+
+| 组件 | 状态 | 依据 |
+|---|---|---|
+| Ollama @11434 | 在跑，模型 `qwen3.5:4b` / `qwen3.5:9b`，目录 `D:\AI\Models\Ollama` | 本机实测 |
+| Open WebUI @8080 | **已停用**（2026-11-13，D-022）：进程与开机自启都关，配置文件仍在 `D:\AI\OpenWebUI` | 根 `AGENTS.md` §10 |
+| 聊天前端 | 无（随 WebUI 一起停用） | `00-meta\tool-registry.md` |
+| DeepTutor 1.7.2 @3782 | 在用（学业问答 / 讲解 / 建库），入口 `C:\KaiXin\DeepTutor\start.ps1` | 同上 |
+| DSH（DeepSeek Harness） | 已终止，不再维护 | 用户决定 |
+
+下面的 8080 / WebUI 排障段落只作历史参考，别照着去修一个没在跑的服务。要重启 WebUI 属于架构变更，先问本人并写 `decisions.md`。
+
 ## 1. 环境快照（2026-10 核实）
 
 ### 硬件
@@ -193,3 +205,10 @@ Ollama 提供 **OpenAI 兼容 API**，任何支持自定义 OpenAI endpoint 的�
 ## 9. 更新日志
 
 - **2026-10-28**：初始版本。基于 `D:\Reborn\03-knowledge\tech-notes\ai-system\` 下两份部署文档创建。已装模型仅 `qwen3.5:4b`。参考了 gschoep/build-with-local-llm-ollama 的 config/VRAM 估算结构和 IsmaelMartinez/delegate-local 的红线写法，但没有抄代码模板（本场景是个人运维，不是用 Ollama 写应用）。
+
+## 契约（2026-12-13）
+
+槽位：本机 AI 环境（模型、端口、显存）
+输入：要装或要停的模型与服务，或一段报错现象
+交付：可复制的命令、状态表更新、风险提示
+验收：端口与显存实测过、状态表与实况一致、不碰凭据

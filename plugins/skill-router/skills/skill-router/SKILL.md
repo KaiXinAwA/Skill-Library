@@ -40,8 +40,22 @@ description: 任务开始前先查这张表：这段活该调哪个 skill、什�
 | 抖音链接 → 知识卡片 | `douyin-knowledge-pipeline` | 长视频走只取音频通道 |
 | Obsidian vault 里的 md / Bases / Canvas / 网页剪藏 / CLI | `obsidian-skills` | 只管怎么写对格式；文字打磨走 humanizer 族，报告走 fyp-report-workflow |
 | 技能库自身维护（改 skill、查镜像） | 本 skill + `check_mirrors.ps1` | 别手改镜像 |
+| 提交前查隐私、判断能不能推到公开仓库 | `publish-guard` | 只判定不改写；要装钩子才用 `-Install` |
+| 卡片库整理（去重 / 改名 / 镜像 / 索引重建） | `card-library-ops` | 抓取与成卡走 `douyin-knowledge-pipeline`，它不改卡正文 |
+| AI 项目失控（跑偏、臃肿、bug 反复、不敢上线） | `project-rescue` | 按症状取十二条之一；一次只做一条，必须贴输出 |
+| 提交前想查漏洞、密钥、依赖风险 | `security-scan` | 本机走 bandit 加 pip-audit，路径 `D:\AI\security-scan\.venv`；safe-anything 被 WDAC 拦住且无法放行，不再重试 |
+| 嫌回答啰唆、要结论先行、省 token | `output-style` | ADHD 十条为主骨；`caveman` 与 `ponytail` 已于 2026-12-15 停用，归档在 `03-Archive\doubao-runtime-disabled`，别再调 |
+| 会话收尾、换模型接力 | `handoff` | 只写五节，不堆历史；跨会话入口最终是 `00-meta\handoff.md` |
+| 录屏 / 录音 / 讲座转逐字稿与笔记 | `lecture-to-notes` | 实时录音走 `doubao-record`；论文正文不归它 |
+| 本机模型、端口、显存、服务开关 | `local-ai-manager` | 改完要同步状态表，别只报"已启动" |
+| 查某个 skill 目录是不是半死（缺 SKILL.md、壳在下一层） | `skillspector` | 只查不改，修还是走本 skill 的准入 |
 | Agent 项目要不要算做完 / 该不该为它新开 skill | 本 skill 的 `references/agent-project-rubric.md` | 六标准缺三条以上先补工程，别加 skill |
 | "一个 skill 把检索+精读+写作+画图全干" | 拆开走上面四行 | 聚合大库（5.7 万星那种）单个水平看命，不进库 |
+| 代码库整体结构、跨文件关系、改动影响面（要图谱，不要逐文件翻） | `graphify` | 先装 `pip install graphifyy` 才有引擎；三个文件的小活直接读，别为它建图 |
+| 架构图、流程图、时序图、数据流图，要能点开操作的 HTML | `archify` | 要静态期刊级图走 `diagram-design`；仪表盘不做 |
+| 五十四种成品图型（Sankey、Wardley、鱼骨、甘特、箱线） | `diagram-design` | 要交互讲解页走 `archify`；它只画图不写解释 |
+| 前端界面设计审查、AI 味界面诊断、按 P0 到 P3 排修复顺序 | `impeccable` | 视觉方向决策仍归 `frontend-design`；后端问题不归它 |
+| 一本书或一堆文档 → 按需加载的技能包（分章正文加术语表） | `book-to-skill` | 音视频转写走 `lecture-to-notes`；它不替你对书下结论 |
 **设计槽的分界（四个以上都沾边时按这张表，不叠加）**
 
 | 任务 | 首选 | 别用 / 备选 |
@@ -53,6 +67,26 @@ description: 任务开始前先查这张表：这段活该调哪个 skill、什�
 | 中文交付物设计（原型 / PPT / 信息图 / 宣传图） | `huashu-design` | 强制先出三个方向；生产级 Web App 不归它 |
 | 视频音频剪辑、字幕、响度、平台导出 | `ffmpeg-skill` | 需本机 ffmpeg 6.1+；不做创意脚本与拍摄 |
 | 论文图或整篇论文 → 可编辑 PPT | `norman-paper-ppt` | 引擎在 `C:\KaiXin\tools\norman\`；Fast mode 必须关 |
+
+## 降级候选（2026-12-13，待执行）
+
+判据：skill 只该装"模型不知道的事"（本机路径、私有状态、验收标准、我的约定）。只装"怎么写更好"的，应该变成规则或模板。
+
+| skill | 为什么不该独占一槽 | 去处 |
+|---|---|---|
+| `assignment-translator` | 只有脚本没有 SKILL.md，本质是工具 | 用法写进 `01-study\AGENTS.md` 一行 |
+| `grilling` / `grill-with-docs` | 质询是模型原生会做的，稀缺的是"何时强制" | 抽成触发器，本体归档 |
+| `prototype` | 原型成本已低，值钱的是"用完就删" | 纪律进 `habits.md` |
+| `writing-for-agents` | 内容是写文档的口径，属规则 | 并入根 `AGENTS.md` 指针区 |
+| `domain-modeling` | 方法模型自带，只有 GLOSSARY 格式不可替代 | 留模板 |
+| `filee` | 外部 CLI 封装，先确认这台机器还在用 | 三个月零调用进 `99-cold` |
+
+
+状态（2026-12-13）：六项已在各自 `SKILL.md` 顶部标「状态」块，未物理移动；`assignment-translator` 的用法记在 `01-study\AGENTS.md`。
+
+执行前置：删或归档都要先问，且四处镜像与三份 `marketplace.json` 同步。
+
+**新 skill 入库前先答一句**：这件事不写 skill，模型自己做会差在哪？答不出来就是规则或模板，不是 skill。
 
 ## 使用纪律
 
@@ -69,3 +103,10 @@ description: 任务开始前先查这张表：这段活该调哪个 skill、什�
 - 卡片 `03-knowledge\cards\lessons\dy_AI越强你越在瞎努力卸载80%的skill把_knowledge.md`（卸载补丁型 skill）
 - 卡片 `03-knowledge\cards\concepts\2026-11-25_concepts_意图债务与编排税.md`（多开会话不解决审查瓶颈）
 - `references/agent-project-rubric.md`（六标准 + 四能力 + 文档治理结构，从三张卡片压成）
+
+## 契约（2026-12-13）
+
+槽位：调度与准入（任务开始前、新 skill 入库前）
+输入：任务描述，或一份新 skill 提案
+交付：一个首选 skill 与明确的别用条件；新 skill 的五问四查结论
+验收：表内命中且不叠加、一句话能说清、加不了行就不该进库

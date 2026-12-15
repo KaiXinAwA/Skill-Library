@@ -72,3 +72,10 @@ Only offer to create an ADR when all three are true:
 3. **The result of a real trade-off**: there were genuine alternatives and you picked one for specific reasons
 
 If any of the three is missing, skip the ADR. Use the format in [ADR-FORMAT.md](./ADR-FORMAT.md).
+
+## 状态（2026-12-13 定档）
+
+定位：规则或模板候选，不是首选 skill。它写的多是“怎么写更好”，模型原生已能达标（判据见 `03-knowledge\tech-notes\2026-12-13_Agent能力边界与skill分层.md`）。
+仍然可用：要建或冻结术语表时
+替代去处：`00-meta\templates\` 里的 GLOSSARY 模板
+处置：不物理移动（镜像与三份 marketplace 会连带改动，收益为零）；真要归档，先问过再搬。

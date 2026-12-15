@@ -1,0 +1,16 @@
+{
+  "name": "card-library-ops",
+  "version": "1.0.0",
+  "description": "卡片库运维：去重、改名、镜像、索引与自查",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "card-library-ops",
+    "shortDescription": "卡片库运维：去重、改名、镜像、索引与自查",
+    "developerName": "KaiXin",
+    "category": "Productivity"
+  }
+}

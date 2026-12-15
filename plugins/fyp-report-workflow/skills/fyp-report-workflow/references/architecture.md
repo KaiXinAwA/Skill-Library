@@ -43,10 +43,10 @@
 
 依据课堂要求，固定为十节：3.1 Introduction、3.2 Research Design、3.3 Population of the Study、3.4 Sample and Sampling Technique、3.5 Research Instruments、3.6 Data Collection Procedures、3.7 Validity and Reliability、3.8 Data Analysis Techniques、3.9 Ethical Considerations、3.10 Chapter Summary。
 
-- 3.2 内含研究哲学（pragmatism）、混合方法、单组准实验三阶段设计。
-- 3.5 内含三个测试表单、四维度评分 rubric、拟议的系统设计与学习流程（3.5.3）；3.5.4 逐维度写清评分责任分配（方法、责任方、依据），并明确 LLM 导师不参与最终评分。
+- 3.2 内含研究哲学（后实证主义与演绎推理）、单一量化设计（并说明为什么不留第二股质性）、单组准实验三阶段设计；3.2.2 名为 Quantitative Design，3.2.4 写方法论选择理由，逐一否掉 RCT、问卷、访谈、开发流程与系统综述。
+- 3.5 内含三个测试表单、四维度评分 rubric、拟议的系统设计与学习流程（3.5.3）；3.5.4 逐维度写清评分责任分配（方法、责任方、依据），Cause Explanation 为研究者初审给建议分、讲师逐条确认，子集盲评算 Cohen's kappa；3.5.5 列出原型的功能与非功能需求（F1 至 F6、N1 至 N5）；并明确 LLM 导师不参与最终评分。
 - 三张图分别为 Figure 3.1 研究流程（Test A 前测、带返修回环的四步引导练习、Test B 后测与 Test C 迁移测试，左栏标 Stage 1 至 3）、Figure 3.2 一次练习会话走完四步（规则匹配、检索与一次模型调用、修正回环）、Figure 3.3 后端分层与一次练习请求的路径。三图统一按 SV 2026-12-06 确认的 Version B 画法：圆角起止、矩形过程、菱形判断、yes/no 标在分支外、纯黑白。
-- 评估程序、四维度、混合评分模型在此定义，必须与 `references/evaluation-design.md` 一致。
+- 评估程序、四维度、分项评分模型在此定义，必须与 `references/evaluation-design.md` 一致。该章不设质性分析小节，3.8.2 已删除。
 
 注：`FYP Template_V5.docx` 的第三章骨架是 Introduction、Chosen Methodology、Stage 1 至 Stage 3、Summary。课堂要求的十节结构更完整且逐项对应 handbook 第 9.1.3 节的内容要求，故以十节为准。此差异已向用户说明并采用十节。
 

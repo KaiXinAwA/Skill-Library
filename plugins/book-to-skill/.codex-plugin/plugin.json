@@ -1,0 +1,16 @@
+{
+  "name": "book-to-skill",
+  "version": "1.0.0",
+  "description": "把书或文档拆成按需加载的 agent 技能，含核心模型、分章正文、术语表与速查表",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "book-to-skill",
+    "shortDescription": "把书或文档拆成按需加载的 agent 技能，含核心模型、分章正文、术语表与速查表",
+    "developerName": "KaiXin",
+    "category": "Productivity"
+  }
+}

@@ -123,7 +123,7 @@ def _first_surname(token):
 def collect_citations(body_lines):
     cited = set()
     for line in body_lines:
-        if RESTATEMENT.search(line):
+        if is_reference_line(line):
             continue
         for m in CITE_NARR.finditer(line):
             name = _first_surname(m.group(1))

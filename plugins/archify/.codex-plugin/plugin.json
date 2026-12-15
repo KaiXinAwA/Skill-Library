@@ -1,0 +1,16 @@
+{
+  "name": "archify",
+  "version": "1.0.0",
+  "description": "用 JSON 规格生成可交互架构图、流程图、时序图，并附一页式讲解与架构诊断",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "archify",
+    "shortDescription": "用 JSON 规格生成可交互架构图、流程图、时序图，并附一页式讲解与架构诊断",
+    "developerName": "KaiXin",
+    "category": "Engineering"
+  }
+}

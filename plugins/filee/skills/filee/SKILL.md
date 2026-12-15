@@ -104,3 +104,10 @@ Output, trimmed:
 ```
 
 Exit code 1. Tell the user something like: "Filee needs the pandoc engine for this. Open Filee, go to Settings → Engines, get it, then I'll try again."
+
+## 状态（2026-12-13 定档）
+
+定位：规则或模板候选，不是首选 skill。它写的多是“怎么写更好”，模型原生已能达标（判据见 `03-knowledge\tech-notes\2026-12-13_Agent能力边界与skill分层.md`）。
+仍然可用：要离线转格式、且这台机器真装着 Filee CLI 时
+替代去处：没装就直接 ffmpeg 或 PIL 写一次性脚本
+处置：不物理移动（镜像与三份 marketplace 会连带改动，收益为零）；真要归档，先问过再搬。

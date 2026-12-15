@@ -14,3 +14,10 @@ Do not duplicate content already captured in other artifacts (specs, plans, ADRs
 Redact any sensitive information, such as API keys, passwords, or personally identifiable information.
 
 If the user passed arguments, treat them as a description of what the next session will focus on and tailor the doc accordingly.
+
+## 契约（2026-12-13）
+
+槽位：交接与状态（每个会话收尾）
+输入：当前会话的进展、待拍板项、踩过的坑
+交付：`00-meta\handoff.md` 五节覆盖写
+验收：五节齐、3 天内更新、根 `HANDOFF.md` 路由在位（check-rules 第 10 项）

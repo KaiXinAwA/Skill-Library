@@ -1,0 +1,16 @@
+{
+  "name": "lecture-to-notes",
+  "version": "1.0.0",
+  "description": "录课转逐字稿与笔记，交付本地 md 与 docx",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "lecture-to-notes",
+    "shortDescription": "录课转逐字稿与笔记，交付本地 md 与 docx",
+    "developerName": "KaiXin",
+    "category": "Productivity"
+  }
+}

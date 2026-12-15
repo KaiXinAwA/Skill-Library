@@ -1,0 +1,3 @@
+interface:
+  display_name: "Lecture To Notes"
+  short_description: "Lecture to transcript and notes, delivered as local md and docx"

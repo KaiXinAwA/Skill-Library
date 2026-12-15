@@ -1,0 +1,16 @@
+{
+  "name": "diagram-design",
+  "version": "1.0.0",
+  "description": "五十四种社论级图表，输出单文件 HTML 加内联 SVG，可导入 drawio、Mermaid、Excalidraw",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "diagram-design",
+    "shortDescription": "五十四种社论级图表，输出单文件 HTML 加内联 SVG，可导入 drawio、Mermaid、Excalidraw",
+    "developerName": "KaiXin",
+    "category": "Engineering"
+  }
+}

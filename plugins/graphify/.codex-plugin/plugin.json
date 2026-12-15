@@ -1,0 +1,16 @@
+{
+  "name": "graphify",
+  "version": "1.0.0",
+  "description": "把代码库、文档与 PDF 变成可查询知识图谱的 /graphify 技能，用 query、path、explain 回答架构问题",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "graphify",
+    "shortDescription": "把代码库、文档与 PDF 变成可查询知识图谱的 /graphify 技能，用 query、path、explain 回答架构问题",
+    "developerName": "KaiXin",
+    "category": "Engineering"
+  }
+}

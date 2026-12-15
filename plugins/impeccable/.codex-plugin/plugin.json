@@ -1,0 +1,16 @@
+{
+  "name": "impeccable",
+  "version": "1.0.0",
+  "description": "前端设计的约束层：二十四个命令加六十三条确定性规则，抓 AI 味界面并按 P0 到 P3 排序修复",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "impeccable",
+    "shortDescription": "前端设计的约束层：二十四个命令加六十三条确定性规则，抓 AI 味界面并按 P0 到 P3 排序修复",
+    "developerName": "KaiXin",
+    "category": "Engineering"
+  }
+}

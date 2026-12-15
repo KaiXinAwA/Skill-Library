@@ -24,3 +24,10 @@ The two branches produce very different artifacts, so getting this wrong wastes 
 4. **Skip the polish.** No tests, no error handling beyond what makes the prototype _runnable_, no abstractions. The point is to learn something fast.
 5. **Surface the state.** After every action (logic) or on every variant switch (UI), print or render the full relevant state so the user can see what changed.
 6. **Capture it when done.** Fold any validated decision into the real code, then capture the prototype itself as a **primary source**: commit it to a throwaway branch, out of main, and leave a context pointer to that branch on the implementation issue. Capture the answer too (the verdict and the question it settled) in the issue or a commit. The main branch keeps only the validated decision.
+
+## 状态（2026-12-13 定档）
+
+定位：规则或模板候选，不是首选 skill。它写的多是“怎么写更好”，模型原生已能达标（判据见 `03-knowledge\tech-notes\2026-12-13_Agent能力边界与skill分层.md`）。
+仍然可用：要一个能点的界面原型给用户看时
+替代去处：`00-meta\habits.md` §7「先做原型再讨论」
+处置：不物理移动（镜像与三份 marketplace 会连带改动，收益为零）；真要归档，先问过再搬。

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Card Library Ops"
+  short_description: "Cards library ops: dedupe, rename, mirror, index, self-check"

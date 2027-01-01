@@ -78,3 +78,22 @@
 - 是否把不领先的指标设成了主战场。
 - 开头几句里，问题与贡献是否都已经出现。
 - 结论里是否混入了新的自我否定。
+
+## 10. 事实准入：读者事实与施工状态
+
+正文只写读者能拿去判断的事实。施工状态留给中文说明、交接单与对话。
+
+三问，任一条答不上就出正文：
+
+1. 读者拿这条能判断什么。答不上，说明它是我们的操作记录。
+2. 删掉它，报告的结论会变错吗。不会变错，说明它是过程噪音。
+3. 它说的是系统的行为，还是我们的施工动作。是施工动作，就出正文。
+
+细则：
+
+- 施工词不进正文。draft、placeholder、stub 作模块名或状态名可以，作说明句谓语不行；中文侧占位、草稿状态、待补、TODO、OWNER 标记、本轮、清库、工作库、交接单、临时脚本一律不出正文。
+- 我们的操作不进正文。清库、留快照、重跑、重抓图、服务没起、脚本删了，这些是过程记录。
+- 不替未来签字。carried into FYP2、reserved for、next stage、must、has to 这类排期词，只在用户明确确认过时才能写；未确认的写成 falls outside this submission 或 not covered by this submission。用户口径里非必备的事，尤其不能写成下一阶段的任务。
+- 表格与下一阶段小节是重灾区。表格每一格也要过三问，状态列只写 demonstrated、partly demonstrated、not yet demonstrated；应对列写改成了什么，不写后来干了什么。
+- 改写优先于删除。placeholder items 写成 items still drawn from the scaffold set rather than the reviewed pool；draft rows 写成 the form loads while its items await review；cleared from the working database 这类整句删。
+- 与脚本的关系。check_report.py 第十一项是告警级，只列疑似行号，不当场判。词表必然误报，例如 CSS3344 里的 snapshot 是表名，所以词表只留窄的一组，其余交人工三问。

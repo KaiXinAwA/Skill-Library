@@ -16,6 +16,10 @@ Warnings (printed, do not block delivery):
   8. Reference-list entries never cited in the body (orphans).
   9. docx vs md paragraph / word count delta beyond tolerance.
  10. Project abbreviation used before its full-term definition.
+
+ 11. Text that reads like build status or a schedule promise. Warning only,
+     because the same words appear in module names and technical prose.
+
 """
 
 import argparse
@@ -78,6 +82,17 @@ EXCLUDE_SURNAMES = {
 }
 
 # Project abbreviations that should carry a full-term definition at first use.
+# Narrow build-status tokens. A hit is a candidate for a human read, not a
+# verdict: prose about a real system uses some of these words legitimately
+# ("Item drafting", a JSON snapshot), so the check names lines and stops.
+FACT_TOKENS = [
+    "placeholder", "stub", "draft status", "draft rows",
+    "second rater", "carried into fyp2", "reserved for fyp2", "next stage",
+    "cleared from the working", "snapshot taken before",
+    "占位", "todo", "owner:", "待补", "本轮",
+    "清库", "工作库", "交接单", "临时脚本",
+]
+
 ABBREV = {
     "AI": "artificial intelligence",
     "LLM": "large language model",
@@ -192,7 +207,8 @@ def check_md(path):
     if con:
         problems.append("contractions on line(s): " + ", ".join(str(i) for i, _ in con))
 
-    per = [(i, l) for i, l in body if PERSON.search(l)]
+    # "My Code" is a rail label in the prototype, not a first-person pronoun.
+    per = [(i, l) for i, l in body if PERSON.search(l.replace("My Code", ""))]
     if per:
         problems.append("first or second person on line(s): " + ", ".join(str(i) for i, _ in per))
 
@@ -231,6 +247,21 @@ def check_md(path):
         window = full_text[:first + len(abbr) + 3]
         if def_pat.search(window) is None:
             warnings.append("abbreviation %s first used without a preceding '%s (...)' definition" % (abbr, full))
+
+    # 11. Build-status wording (warning level). See writing-rules section 10.
+    fact = []
+    for i, l in body:
+        low = l.lower()
+        for tok in FACT_TOKENS:
+            if tok in low:
+                fact.append("%d:%s" % (i, tok))
+                break
+    if fact:
+        warnings.append(
+            "possible build-status wording at line:token "
+            + ", ".join(fact[:12])
+            + " (judge each against writing-rules 10, not a failure)"
+        )
 
     print("source:", path)
     print("  chapter:", ch or "unknown", "| headings:", len(headings), "| pipe tables:", tables)

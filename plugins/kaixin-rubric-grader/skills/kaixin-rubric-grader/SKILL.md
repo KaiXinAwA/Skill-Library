@@ -85,6 +85,20 @@ description: 用于授课型课程作业（CSS3163、CSS3344、CSS3153、MPU3212
 
 除这三档不设第四种处理。任何一处说不清属于哪档，一律降为 comment_only 并在报告里写明原因。
 
+## 事实准入：正文只写读者事实
+
+模式 B 与模式 C 动到的每一句，落进正文前先过三问。任一条答不上，退回 comment_only。
+
+1. 读者（讲师）拿这条能判断什么。答不上，说明它是我们的施工记录。
+2. 删掉它，成绩判断会变错吗。不会变错，说明是过程噪音。
+3. 它描述系统或作品的行为，还是我们的施工动作。是施工动作就出正文。
+
+四类一律不进正文：占位、草稿、待补、TODO、OWNER 这类施工词；清库、重跑、临时脚本、服务没起这类我们的操作；carried into、reserved for、下一阶段要做这类替未来签字的排期；以及只在我们聊天里成立、稿子里没有依据的事实。
+
+改写优先于删除：占位题写成 the paper carries scaffold items rather than reviewed ones；草稿状态写成 the form exists and its items await review；整句只是交代我们干了什么，就整句删。
+
+表格与小节标题同样适用。状态列只允许 demonstrated、partly demonstrated、not yet demonstrated 三档。改稿时若发现原稿本来就有这类句子，记进 `_Rubric_Log.md` 的备注列，标明「原稿既有，非本轮引入」，不自作主张删掉别人的内容，先报给作者。
+
 ## 两轮自审
 
 第一轮：每条改动挂到具体 Rubric 条目和缺陷标签，挂不上的退回。

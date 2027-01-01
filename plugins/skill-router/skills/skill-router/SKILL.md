@@ -35,6 +35,7 @@ description: 任务开始前先查这张表：这段活该调哪个 skill、什�
 | 摸清一个学术方向、选题依据 | `doubao-academic-researcher` | 红榜里的 `arc` 在 GitHub 已 404，别照名字去找 |
 | FYP 报告写作与维护（Ch1–Ch5、引文、格式） | `fyp-report-workflow` | 它管流程，文字打磨仍走上面两个 humanizer；其他课程作业与项目不调这个技能 |
 | 已成稿的章节被判 AI 味重，要按本人水平重写并留下改前改后记录 | `humanize-report-workflow` | 管过程不管结果：从零写作、结构、引文核验、检测器指标都不归它；单段词层打磨仍走 humanizer 族，别叠加 |
+| 授课型课程作业要按讲师 Rubric 找扣分点、按档改稿再看改了多少 | `kaixin-rubric-grader` | 只管课程作业的自评与改稿；FYP1 走 `fyp-report-workflow`，去 AI 腔走 humanizer 族，引文核验与翻译不归它 |
 | 课程作业文稿（小组/个人报告、案例分析、商业计划书、问卷与调研分析、实验或技术报告、答辩陈述） | 先按语言选 humanizer 族：英文 `academic-humanizer`，叙事取舍 `anti-defensive-writing`，中文 `humanizer-zh` | 别把降检测率当目标；FYP 五章流程不走这一行 |
 | 作业里的代码、移动应用原型、脚本与演示工程 | `code-acceptance` 八步验收；项目失控再 `project-rescue` | 一次性探查脚本可跳性能与回滚两步 |
 | 课程 PPT、答辩演示、图文汇报 | 内容与论证走 `academic-pptx`；要原生可编辑 .pptx 走 `ppt-master`；论文图转 PPT 用 `norman-paper-ppt`；中文交付物设计用 `huashu-design`；出稿前读 `references/card-sources.md` 第四节 | 纯口播稿不走设计类；`ppt-master` 的 SKILL.md 不许改 |

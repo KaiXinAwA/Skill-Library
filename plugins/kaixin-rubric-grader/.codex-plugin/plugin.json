@@ -1,0 +1,16 @@
+{
+  "name": "kaixin-rubric-grader",
+  "version": "1.0.0",
+  "description": "授课型课程作业按讲师 Rubric 自评与改稿：先只评分定位扣分点，再按 replace/delete/comment_only 三档分流改稿，最后报词级改动比例与复评。只处理课程作业，不碰 FYP1 报告、通用去 AI 腔与从零写作。",
+  "author": {
+    "name": "KaiXinAwA"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "kaixin-rubric-grader",
+    "shortDescription": "授课型课程作业按讲师 Rubric 自评与改稿：先只评分定位扣分点，再按 replace/delete/comment_only 三档分流改稿，最后报词级改动比例与复评。只处理课程作业，不碰 FYP1 报告、通用去 AI 腔与从零写作。",
+    "developerName": "KaiXinAwA",
+    "category": "Productivity"
+  }
+}

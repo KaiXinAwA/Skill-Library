@@ -648,6 +648,19 @@
       },
       "category": "Productivity",
       "description": "Get a finished page onto the public web so anyone can open the link: pick the host, walk the upload, verify reachability from outside."
+    },
+    {
+      "name": "kaixin-rubric-grader",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kaixin-rubric-grader"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "description": "Score coursework against the lecturer's rubric, then revise in three lanes and report the change ratio."
     }
   ]
 }

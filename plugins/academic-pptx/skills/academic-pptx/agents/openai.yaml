@@ -1,0 +1,3 @@
+display_name: Academic PPTX
+short_description: Academic deck content and argument structure, with a communication-first design floor.
+default_prompt: Plan and check an academic presentation: action titles, ghost deck test, one exhibit per results slide, in-slide citations, References page.

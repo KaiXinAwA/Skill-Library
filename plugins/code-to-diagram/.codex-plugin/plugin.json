@@ -1,0 +1,16 @@
+{
+  "name": "code-to-diagram",
+  "version": "1.0.0",
+  "description": "把源码变成可编辑的 draw.io 图（.drawio）与核对过的 PNG，类图、ER、时序、状态、流程图、调用与依赖图都能出",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "code-to-diagram",
+    "shortDescription": "把源码变成可编辑的 draw.io 图（.drawio）与核对过的 PNG，类图、ER、时序、状态、流程图、调用与依赖图都能出",
+    "developerName": "KaiXin",
+    "category": "Engineering"
+  }
+}

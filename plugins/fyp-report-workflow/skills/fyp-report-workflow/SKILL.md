@@ -1,6 +1,6 @@
 ---
 name: fyp-report-workflow
-description: 用于 UTS BCS FYP 报告（D:\Reborn\01-study\fyp1）的写作与维护：Chapter 1 至 5 撰写与修订、Reference 引文核验与书目、markdown 转 docx 与核查、目录架构与交接文档、导师与 SV 沟通材料。用户提到 FYP、chapter、introduction、literature review、methodology、preliminary results、project planning、reference 核查、TRF、handbook，或要接手续写该报告时使用。动笔前必须先读知识库与 handbook 并确认架构。
+description: 用于 UTS BCS FYP 报告（D:\Reborn\01-study\fyp1）的写作与维护：Chapter 1 至 5 撰写与修订、Reference 引文核验与书目、markdown 转 docx 与核查、目录架构与交接文档、导师与 SV 沟通材料。用户提到 FYP、chapter、introduction、literature review、methodology、preliminary results、project planning、reference 核查、TRF、handbook，或要接手续写该报告时使用。动笔前必须先读知识库与 handbook 并确认架构。本技能只服务 FYP1，其他课程作业、项目与通用文稿不调它，通用写作走调度表 humanizer 族。
 ---
 
 # FYP 报告工作流

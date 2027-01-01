@@ -40,6 +40,7 @@ python "D:\AI\douyin_text_extraction\build_cards_index.py"
 - 用户发来抖音分享链接或分享文本，要求"提取/整理/存进知识库"
 - 用户提供多条链接（文本文件、Excel、聊天里多条）要求批量处理
 - 用户已有逐字稿/笔记文本，要求整理成知识卡片入库
+- 裸链接或零散摘要不落笔记，一律走成卡入库流程，不留只有链接的空卡
 
 ## 依赖（已在本机装好）
 
@@ -76,6 +77,7 @@ python "D:\Reborn\skill\Skill-Library\02-Custom\douyin-knowledge-pipeline\script
 4. 入库走 Open WebUI 两步 API：上传文件 → 关联知识库。脚本用 requests 标准 multipart（**不要用 urllib 手拼 multipart，会超时**），且幂等：同名文件已在库则直接复用，重复处理同一链接不会产生重复文件。
 5. RAG 引用验证：对话时以 `files: [{id: "<知识库ID>", type: "collection", status: "processed"}]` 传参（`knowledge` 参数不生效）。
 6. Open WebUI 工具调用：裸 API 请求（无 chat_id/id/stream）**不会执行工具**。WebUI 界面聊天天然走对路径；API 直调需用 `params.function_calling: "legacy"` + `tool_ids`（Path B），或完整 chat 流程（Path A）。
+7. **链接必成卡，不留裸链**：收到短链、完整链接或分享文本，一律走成卡入库，不把裸链接或零散摘要直接贴进笔记。ASR 正文为空或只回标题时，用抽帧加画面字幕兜底成卡，并在卡片里区分内容来自口播还是画面；不许产出只有链接的空卡（D-074）。
 
 ## 验证方法
 

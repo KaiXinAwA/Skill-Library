@@ -1,0 +1,16 @@
+{
+  "name": "academic-pptx",
+  "version": "1.0.0",
+  "description": "学术演示的内容与论证层规范：行动式标题、ghost deck 测试、结果页一页一图、40 词上限、引文与 References 页、白底单色加无衬线字体的通信优先版式。不管文件怎么生成，也不管中文宣传型设计。",
+  "author": {
+    "name": "Gabberflast"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "academic-pptx",
+    "shortDescription": "答辩与学术汇报的内容层规范，管论证结构与学术设计底线，不管文件生成",
+    "developerName": "Gabberflast",
+    "category": "Education"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "diagram-workflow",
+  "version": "1.0.0",
+  "description": "图形交付的工序编排，按信息类型选工具，按定问题、取事实、定形态、画、看与交付五段排",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "diagram-workflow",
+    "shortDescription": "图形交付的工序编排，按信息类型选工具，按定问题、取事实、定形态、画、看与交付五段排",
+    "developerName": "KaiXin",
+    "category": "Engineering"
+  }
+}

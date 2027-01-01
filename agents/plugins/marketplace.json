@@ -293,6 +293,19 @@
       "category": "Developer Tools"
     },
     {
+      "name": "humanize-report-workflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/humanize-report-workflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "description": "De-AI an existing academic chapter with the author in the loop: diagnose, draft section by section, land with a change log."
+    },
+    {
       "name": "humanizer-zh",
       "source": {
         "source": "local",
@@ -315,6 +328,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Engineering"
+    },
+    {
+      "name": "leader",
+      "source": {
+        "source": "local",
+        "path": "./plugins/leader"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     },
     {
       "name": "lecture-to-notes",
@@ -550,6 +575,79 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Security"
+    },
+    {
+      "name": "academic-pptx",
+      "source": {
+        "source": "local",
+        "path": "./plugins/academic-pptx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    },
+    {
+      "name": "ppt-master",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ppt-master"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "coding-workflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/coding-workflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "code-to-diagram",
+      "source": {
+        "source": "local",
+        "path": "./plugins/code-to-diagram"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "diagram-workflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/diagram-workflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kaixin-deploy-workflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kaixin-deploy-workflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "description": "Get a finished page onto the public web so anyone can open the link: pick the host, walk the upload, verify reachability from outside."
     }
   ]
 }

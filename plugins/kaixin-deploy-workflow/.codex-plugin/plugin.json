@@ -1,0 +1,16 @@
+{
+  "name": "kaixin-deploy-workflow",
+  "version": "1.0.0",
+  "description": "把已经做好的网页或静态站点搬上公网的一套工序：判类型、选托管、走上传、外部视角自测、写清哪几步必须本人做。不管从零建应用、写页面与后端。",
+  "author": {
+    "name": "KaiXinAwA"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "kaixin-deploy-workflow",
+    "shortDescription": "把已经做好的网页或静态站点搬上公网的一套工序：判类型、选托管、走上传、外部视角自测、写清哪几步必须本人做。",
+    "developerName": "KaiXinAwA",
+    "category": "Productivity"
+  }
+}

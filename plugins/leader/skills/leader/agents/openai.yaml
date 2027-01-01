@@ -1,0 +1,3 @@
+interface:
+  display_name: "Leader"
+  short_description: "把一句话想法拆成 Agent 能独立跑完的目标任务书"

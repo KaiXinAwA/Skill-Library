@@ -1,0 +1,7 @@
+# gitleaks 配置：沿用默认规则，只对下面这处误报开豁免
+[extend]
+useDefault = true
+
+[allowlists]
+description = "ppt-master 动画预设 JSON 里的 key 字段是预设名，不是密钥"
+paths = ['''plugins/ppt-master/skills/ppt-master/scripts/pptx_animation_presets\.json''']

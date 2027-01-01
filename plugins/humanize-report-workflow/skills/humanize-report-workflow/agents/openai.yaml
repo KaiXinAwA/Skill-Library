@@ -1,0 +1,3 @@
+interface:
+  display_name: "Humanize Report Workflow"
+  short_description: "De-AI an existing academic chapter with the author in the loop"

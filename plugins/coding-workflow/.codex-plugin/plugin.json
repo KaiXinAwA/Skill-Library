@@ -1,0 +1,16 @@
+{
+  "name": "coding-workflow",
+  "version": "1.0.0",
+  "description": "代码交付的工序编排，按摸现状、定方案、动手、提性能、审与收五段排，每段指定调谁与交什么",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "coding-workflow",
+    "shortDescription": "代码交付的工序编排，按摸现状、定方案、动手、提性能、审与收五段排，每段指定调谁与交什么",
+    "developerName": "KaiXin",
+    "category": "Engineering"
+  }
+}

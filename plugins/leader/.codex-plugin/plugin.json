@@ -1,0 +1,16 @@
+{
+  "name": "leader",
+  "version": "1.0.0",
+  "description": "把一句话想法拆成 AI Agent 能独立跑完的目标任务书，/goal 直接可跑。",
+  "author": {
+    "name": "KaiXin"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "leader",
+    "shortDescription": "把一句话想法拆成 AI Agent 能独立跑完的目标任务书，/goal 直接可跑。",
+    "developerName": "KaiXin",
+    "category": "Productivity"
+  }
+}

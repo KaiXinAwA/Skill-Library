@@ -1,0 +1,16 @@
+{
+  "name": "humanize-report-workflow",
+  "version": "1.0.0",
+  "description": "把已成稿的学术正文改回作者笔下：先诊断成因层，再一节一节出英文加中文稿等作者 refine，落盘时归档改前版本并留改前改后对照。不管从零写作、结构、引文核验与检测器指标。",
+  "author": {
+    "name": "KaiXinAwA"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "humanize-report-workflow",
+    "shortDescription": "把已成稿的学术正文改回作者笔下：先诊断成因层，再一节一节出英文加中文稿等作者 refine，落盘时归档改前版本并留改前改后对照。不管从零写作、结构、引文核验与检测器指标。",
+    "developerName": "KaiXinAwA",
+    "category": "Productivity"
+  }
+}

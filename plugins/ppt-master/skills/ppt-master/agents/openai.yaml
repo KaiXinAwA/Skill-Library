@@ -1,0 +1,3 @@
+display_name: PPT Master
+short_description: Generate or rebuild editable native PPTX decks, fill templates, add narration and animation.
+default_prompt: Build an editable PPTX from the given source material with the ppt-master workflow, running the attribution guard before any other step.

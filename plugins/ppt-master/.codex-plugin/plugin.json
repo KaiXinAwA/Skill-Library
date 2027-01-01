@@ -1,0 +1,16 @@
+{
+  "name": "ppt-master",
+  "version": "8.2.0",
+  "description": "把内容或整份视觉做成可编辑 PPTX：原生文本与富文本、187 个 Office 预设形状、22 类图表、48 种转场、203 个动画、旁白配音、模板填充与美化。带强制执行完整性闸门，SKILL.md 不许改。",
+  "author": {
+    "name": "Hugo He"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ppt-master",
+    "shortDescription": "从零生成或重排美化可编辑 PPTX，能套模板、加旁白、出动画",
+    "developerName": "Hugo He",
+    "category": "Productivity"
+  }
+}
